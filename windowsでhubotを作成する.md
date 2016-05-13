@@ -55,12 +55,12 @@ hubotを生成しましょう。
 ```
 
 ジェネレータが起動すれば、各質問に答えていきます。  
-`Bot adaptor`の項目には`slack`と入力します。
+`Bot adapter`の項目には`slack`と入力します。
 
 もしエラーが発生してうまくいかない場合は、コマンドラインですべて指定する方法があります。  
 この方法を使用するとうまくいく場合があります。
 ```
-> yo hubot --owner="User" --name="test-bot" --description="my first bot" --adaptor=slack
+> yo hubot --owner="User" --name="test-bot" --description="my first bot" --adapter=slack
 ```
 
 ## hubotの動作確認
