@@ -3,7 +3,7 @@
  windowsでhubotを生成した時の手順をここに示します。
 
 
- ## node.jsのインストール
+## node.jsのインストール
 
  https://nodejs.org/ にアクセスし、最新版のnode.jsのインストーラをダウンロードします。  
  インストーラを実行し、node.jsをインストールします。  
