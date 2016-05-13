@@ -1,6 +1,4 @@
-# windowsでhubotを作成する
-
- windowsでhubotを生成した時の手順をここに示します。
+windowsでhubotを生成した時の手順をここに示します。
 
 
 ## node.jsのインストール
