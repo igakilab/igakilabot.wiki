@@ -10,5 +10,5 @@ $ heroku <コマンド> --app <webapp名>
    ```
   - リポジトリをクローン
    ```
-   $ git clone git@heroku.com:<webapp名>.git
+   $ git clone git@heroku.com:<webapp名>.git -o heroku
    ```
