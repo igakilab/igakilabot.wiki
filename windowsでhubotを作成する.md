@@ -1,5 +1,5 @@
 windowsでhubotを生成した時の手順をここに示します。
-- [node.jsのインストール](#node.jsのインストール)
+- [node.jsのインストール](#nodejsのインストール)
 - [パッケージの準備](#パッケージの準備)
 - [hubotの生成](#hubotの生成)
 - [hubotの動作確認](#hubotの動作確認)
