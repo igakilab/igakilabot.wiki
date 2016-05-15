@@ -1,4 +1,5 @@
 windowsでhubotを生成した時の手順をここに示します。
+- [node.jsのインストール](node.jsのインストール)
 
 
 ## node.jsのインストール
