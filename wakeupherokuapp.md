@@ -7,13 +7,15 @@ sleep_time=1
 log_file=~/wakeupherokuapp.log
 
 # 関数の定義
-check_wakeup_hour()
+# is_wakeup_hour <hour> <wakeup_hour> <sleep_hour>
+# 起動している時間帯の時に0を返却します
+is_wakeup_hour()
 {
-  if [ $wakeup_time -le $sleep_time ] ; then
-    if [ $1 -ge $wakeup_time ] && [ $1 -lt $sleep_time ]
+  if [ $2 -le $3 ] ; then
+    if [ $1 -ge $2 ] && [ $1 -lt $3 ]
       then return 0 ; fi
   else
-    if [ $1 -ge $wakeup_time ] || [ $1 -lt $sleep_time ]
+    if [ $1 -ge $2 ] || [ $1 -lt $3 ]
       then return 0 ; fi
   fi
   return 1
@@ -23,7 +25,7 @@ check_wakeup_hour()
 echo "---------------------" >> $log_file
 echo "----- WAKEUPHEROKUAPP (" `date` ")" >> $log_file
 
-if check_wakeup_hour `date "+%-H"` ; then
+if is_wakeup_hour `date "+%-H"` &wakeup_time $sleep_time ; then
   echo "----- send http request" >> $log_file
   # ここにhttp送信コマンドを書く
   wget "http://testbot-igakilab.herokuapp.com/" 1>> $log_file 2>&1
