@@ -7,7 +7,8 @@
 - アドオンのschedulerを使い、指定した時間にアプリを起動させる(問題あり)
 
 参考url
-- 
+- http://qiita.com/tenten0213/items/06935e62ea363f75b4f3
+- http://blog.spacemarket.com/code/hubot-on-heroku-free-dyno/
 
 ## heroku-keepaliveを設定する
  
