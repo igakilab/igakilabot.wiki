@@ -25,7 +25,7 @@ is_wakeup_hour()
 echo "---------------------" >> $log_file
 echo "----- WAKEUPHEROKUAPP (" `date` ")" >> $log_file
 
-if is_wakeup_hour `date "+%-H"` &wakeup_time $sleep_time ; then
+if is_wakeup_hour `date "+%-H"` $wakeup_time $sleep_time ; then
   echo "----- send http request" >> $log_file
   # ここにhttp送信コマンドを書く
   wget "http://testbot-igakilab.herokuapp.com/" 1>> $log_file 2>&1
