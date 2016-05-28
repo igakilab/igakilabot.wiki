@@ -9,3 +9,5 @@ Welcome to the igakilabot wiki!
 - hubotのポートとhttpのpost受信
   - http://int128.hatenablog.com/entry/2015/11/14/162217
   - http://blog.odoruinu.net/2014/07/08/how-to-integrate-self-hosted-hubot-with-slack/
+- hubotのgithubページ
+  - https://github.com/github/hubot/blob/master/docs/scripting.md
