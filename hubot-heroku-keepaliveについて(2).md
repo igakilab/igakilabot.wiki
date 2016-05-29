@@ -40,7 +40,7 @@ if is_wakeup_hour `date "+%-H"` $wakeup_time $sleep_time ; then
   echo "----- send http request" >> $log_file
   # ここにhttp送信コマンドを書く
   wget "http://testbot-igakilab.herokuapp.com/" 1>> $log_file 2>&1
-  wget "http://igakilabot.herokuapp.com/" 1>> $log_file 2>%1
+  wget "http://igakilabot.herokuapp.com/" 1>> $log_file 2>&1
 fi
 ```
 
